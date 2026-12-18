@@ -29,4 +29,4 @@
 - 🌐 Building Ecoverve TechSolution
 
 ### 📫 Connect With Me
-[LinkedIn](https://linkedin.com/in/anurag) | [Website](https://ecoverve-techsolution.vercel.app)
+[LinkedIn](#) | [Website](https://ecoverve-techsolution.vercel.app)
